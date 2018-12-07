@@ -24,16 +24,16 @@ Welcome to the 1071-database-G13 wiki!
 
 基礎流程：
 1. 首頁：(假的)住輔組官網
-    * 點選修繕專區
+    * 點選修繕系統
 1. 登入頁面：sign in、sign up
     * 輸入學號、密碼
 1. 維修系統
     * 一般使用者：list、add、search
       * 觀看自己目前的報修紀錄
-      * 新增報修單
+      * 新增報修單 [範例](http://goo.gl/Zoqimd)
       * 查詢自己以前的報修紀錄
     * 工作人員：list、add、edit、search
-      * 觀看目前的報修單，填寫其維修單
+      * 觀看目前的報修單，填寫其維修單 [範例](https://goo.gl/4TDbEA)
       * 新增、編輯、查詢報修單
     * 單位負責人：list、add、edit、delete、search
       * 觀看目前的報修單、審核維修單
