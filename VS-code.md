@@ -22,3 +22,4 @@
 * vscode-icons：icon主題方便查看檔案類型(可不安裝)
 * TypeScript Toolbox：提示快速import
 * Auto Import：自動import
+* Prettier - Code formatter：美化html css js 及一些檔案
