@@ -3,4 +3,4 @@
 
 * Auto Close Tag：自動把右括號或結束標籤補上
 * Guides：方便識別程式區塊
-![](https://raw.githubusercontent.com/spywhere/vscode-guides/master/images/screenshot.png)
+  * ![](https://raw.githubusercontent.com/spywhere/vscode-guides/master/images/screenshot.png)
