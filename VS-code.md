@@ -20,3 +20,5 @@
 * Guides：方便識別程式區塊
   * ![](https://raw.githubusercontent.com/spywhere/vscode-guides/master/images/screenshot.png)
 * vscode-icons：icon主題方便查看檔案類型(可不安裝)
+* TypeScript Toolbox：提示快速import
+* Auto Import：自動import
