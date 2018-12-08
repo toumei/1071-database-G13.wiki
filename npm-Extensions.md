@@ -1,16 +1,17 @@
 ### server:
- * express-generator
- * mysql2
- * nodemon
+* express-generator
+* mysql2
+* nodemon
 ---
 ### client:
- * create-react-app
- * axios
- * bootstrap
-   * bootstrap@4.0.0
- * react-bootstrap-table-next
- * react-bootstrap-table2-filter
- * react-bootstrap-table2-paginator
- * react-router-dom
- * json-server
+* create-react-app
+* axios
+* bootstrap
+  * bootstrap@4.0.0
+* react-bootstrap-table-next
+* react-bootstrap-table2-filter
+* react-bootstrap-table2-paginator
+* react-bootstrap-table2-toolkit 
+* react-router-dom
+* json-server
 ---
