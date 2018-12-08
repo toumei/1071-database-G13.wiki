@@ -12,6 +12,7 @@
 * [react router 用法](https://segmentfault.com/a/1190000010174260)
 * [react router 範例](https://codepen.io/pshrmn/pen/YZXZqM)
 * [react router error](https://tylermcginnis.com/react-router-handling-404-pages/)
+* [react 生命週期](http://andyyou.logdown.com/posts/178998-reactjs-assembly-operation-and-life-cycle)
 ---
 ### passport
 * [passport](https://github.com/jaredhanson/passport)
