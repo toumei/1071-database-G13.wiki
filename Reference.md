@@ -1,6 +1,13 @@
 ### express：
-#### fontawesome：
-* [fontawesome](https://fontawesome.com/icons?d=gallery)
+* fontawesome：
+  * [fontawesome](https://fontawesome.com/icons?d=gallery)
+* passport
+  * [passport](https://github.com/jaredhanson/passport)
+  * [passport-local](https://github.com/jaredhanson/passport-local)
+  * [passport-jwt](https://github.com/themikenicholson/passport-jwt)
+* JSON Web Token
+  * [Node 實作 jwt 驗證 API](https://segmentfault.com/a/1190000005783306)
+  * [Express + JWT用户认证最轻实践](https://juejin.im/post/5b06c6baf265da0db4791805)
 ---
 ### react：
 * [react 官方文件](https://reactjs.org/tutorial/tutorial.html)
@@ -12,20 +19,9 @@
 * [react 生命週期](http://andyyou.logdown.com/posts/178998-reactjs-assembly-operation-and-life-cycle)
 ---
 ### 通用：
-#### bootstrap：
-* [bootstrap 官方文件(英文版)](https://getbootstrap.com/)
-* [bootstrap 官方文件(中文版)](https://bootstrap.hexschool.com/)
----
-
-### passport
-* [passport](https://github.com/jaredhanson/passport)
-* [passport-local](https://github.com/jaredhanson/passport-local)
-* [passport-jwt](https://github.com/themikenicholson/passport-jwt)
----
-### JSON Web Token
-* [Node 實作 jwt 驗證 API](https://segmentfault.com/a/1190000005783306)
-* [Express + JWT用户认证最轻实践](https://juejin.im/post/5b06c6baf265da0db4791805)
----
-### 其他:
-* [git bash 指令](https://zlargon.gitbooks.io/git-tutorial/content/patch/)
-* [MySQL 指令](http://note.drx.tw/2012/12/mysql-syntax.html)
+* bootstrap：
+  * [bootstrap 官方文件(英文版)](https://getbootstrap.com/)
+  * [bootstrap 官方文件(中文版)](https://bootstrap.hexschool.com/)
+* 其他:
+  * [git bash 指令](https://zlargon.gitbooks.io/git-tutorial/content/patch/)
+  * [MySQL 指令](http://note.drx.tw/2012/12/mysql-syntax.html)
