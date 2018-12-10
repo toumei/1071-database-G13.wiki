@@ -2,6 +2,11 @@
 * express-generator
 * mysql2
 * nodemon
+* passport
+* passport-local
+* passport-jwt
+* jsonwebtoken
+* axios
 ---
 ### client:
 * create-react-app
