@@ -13,15 +13,6 @@ Welcome to the 1071-database-G13 wiki!
 1. demo測試資料
 ---
 
-### 使用的套件
-* mysql2
-* passport
-* passport-local
-* passport-jwt
-* jsonwebtoken
-* axios
----
-
 基礎流程：
 1. 首頁：(假的)住輔組官網
     * 點選修繕系統
