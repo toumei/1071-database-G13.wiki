@@ -13,7 +13,7 @@
      1. git status (再次確認是否有沒新增到的檔案)
      1. git push (再次確認是否有顯示 Everything up-to-date)
    * 沒上傳成功
-     1. git pull (先更新本機檔案)
+     1. git pull (先更新本機檔案，如果跑出一串奇怪東西請關掉程式直接去做步驟2)
      1. 去 VS code 檢查檔案
      1. git status (再次確認是否有沒新增到的檔案)
      1. git push (再次確認是否有顯示 Everything up-to-date)
