@@ -1,12 +1,16 @@
 ### server:
 * express-generator
-* mysql2
 * nodemon
+* sequelize
+* epilogue
 * passport
 * passport-local
 * passport-jwt
 * jsonwebtoken
-* axios
+* express-jwt
+* express-acl
+* bcryptjs
+
 ---
 ### client:
 * create-react-app
